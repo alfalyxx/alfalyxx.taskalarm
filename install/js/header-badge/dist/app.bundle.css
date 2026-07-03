@@ -1,0 +1,21 @@
+.alfalyxx-taskalarm-badge__icon-wrap {
+	position: relative;
+	cursor: pointer;
+}
+
+.alfalyxx-taskalarm-badge__ui-icon {
+	--ui-icon-set__icon-size: 24px;
+	--ui-icon-set__icon-color: var(--ui-color-design-outline-na-content);
+}
+
+.alfalyxx-taskalarm-badge__counter-host {
+	position: absolute;
+	top: 0;
+	right: 0;
+	z-index: 2;
+	pointer-events: none;
+}
+
+.alfalyxx-taskalarm-badge__counter-host:empty {
+	display: none;
+}
